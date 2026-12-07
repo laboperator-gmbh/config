@@ -28,8 +28,8 @@
     "tsc": "tsc --noEmit"
   },
   "dependencies": {
-    "@babel/core": "^7.29.16",
-    "prettier": "^3.10.1",
+    "@babel/core": "^7.29.17",
+    "prettier": "^3.10.2",
     "sort-package-json": "^4.1.0",
     "typescript": "^6.0.3"
   },
