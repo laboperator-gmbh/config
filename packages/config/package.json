@@ -28,9 +28,9 @@
     "tsc": "tsc --noEmit"
   },
   "dependencies": {
-    "@babel/core": "^7.29.20",
+    "@babel/core": "^7.29.21",
     "prettier": "^3.10.3",
-    "sort-package-json": "^4.1.0",
+    "sort-package-json": "^4.2.0",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
