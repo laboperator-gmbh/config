@@ -30,7 +30,7 @@
   "dependencies": {
     "@babel/core": "^7.29.21",
     "prettier": "^3.10.3",
-    "sort-package-json": "^4.2.0",
+    "sort-package-json": "^4.2.1",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
